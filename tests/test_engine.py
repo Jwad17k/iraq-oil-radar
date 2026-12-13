@@ -27,3 +27,10 @@ def test_unrelated_dropped():
 def test_stem_matches_longer_word():
     r = score_item("CPECC recruiting Iraqi engineers for Basra project", "", H(3), NOW)
     assert r and r["category"] == "hiring"
+
+def test_non_iraq_ioc_news_dropped():
+    assert score_item("BP nears sale of North Sea assets to Serica Energy", "", H(2), NOW) is None
+
+def test_field_name_counts_as_iraq_and_stake_is_contract():
+    r = score_item("Lukoil says it sold West Qurna-2 stake to Chevron", "", H(2), NOW)
+    assert r and r["company"] == "Chevron" and r["category"] == "contract"

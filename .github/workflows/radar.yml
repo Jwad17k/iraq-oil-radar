@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "17 */4 * * *"   # every 4 hours (UTC)
   workflow_dispatch:          # manual "Run workflow" button
+    inputs:
+      test_telegram:
+        description: "Send a Telegram test message"
+        type: boolean
+        default: false
 
 permissions:
   contents: write             # lets the job commit docs/news.json
@@ -22,7 +27,7 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt pytest
       - run: python -m pytest -q tests
-      - run: python -m radar.run
+      - run: python -m radar.run ${{ inputs.test_telegram && '--test-telegram' || '' }}
         env:
           FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}

@@ -23,3 +23,7 @@ def test_old_dropped():
 
 def test_unrelated_dropped():
     assert score_item("Football match in Baghdad", "", H(1), NOW) is None
+
+def test_stem_matches_longer_word():
+    r = score_item("CPECC recruiting Iraqi engineers for Basra project", "", H(3), NOW)
+    assert r and r["category"] == "hiring"

@@ -21,3 +21,20 @@ def test_collect_dedupes_and_filters(monkeypatch):
     assert len(items) == 2 and not errors
     assert items[0]["category"] in ("hiring", "contract")
     assert all("price" not in t for t in titles)
+
+def test_fetch_retries_on_429(monkeypatch):
+    import urllib.error
+    calls = {"n": 0}
+    class R:
+        def __enter__(self): return self
+        def __exit__(self, *a): pass
+        def read(self): return b"<rss><channel></channel></rss>"
+    def fake(req, timeout):
+        calls["n"] += 1
+        if calls["n"] == 1:
+            raise urllib.error.HTTPError(req.full_url, 429, "Too Many", {}, None)
+        return R()
+    monkeypatch.setattr(run.urllib.request, "urlopen", fake)
+    monkeypatch.setattr(run.time, "sleep", lambda s: None)
+    run.fetch("https://x")
+    assert calls["n"] == 2

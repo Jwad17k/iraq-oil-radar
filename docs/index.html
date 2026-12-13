@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>رادار نفط العراق</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600&family=Noto+Kufi+Arabic:wght@800&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#eef1f2;--surface:#fff;--ink:#13202a;--muted:#56666f;--line:#d4dce0;--flare:#c94a17;--crude:#0d5f63;
+  --contract:#1f6fb2;--hiring:#2e7d4f;--project:#0d5f63;--people:#7a4fb3;--risk:#b42318;--general:#7a8790}
+@media (prefers-color-scheme:dark){:root{--paper:#0d1418;--surface:#152027;--ink:#e4ecef;--muted:#97a8b0;--line:#26363f;--flare:#ff7b3f;--crude:#55bdb7;
+  --contract:#6aaee8;--people:#b495e6;--hiring:#5cc08a;--risk:#f07a6e}}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 "IBM Plex Sans Arabic",Tahoma,sans-serif}
+header{background:#13202a;color:#eef1f2;padding:22px 0}
+.wrap{max-width:1000px;margin:0 auto;padding:0 18px}
+h1{font:800 28px "Noto Kufi Arabic",sans-serif;margin:0}
+.sub{opacity:.8;margin:4px 0 0}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
+.chip{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:4px 12px;font:600 14px inherit;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+input{flex:1 1 200px;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:8px;padding:6px 10px;font:inherit}
+.list{display:grid;gap:10px;padding-bottom:40px}
+.item{background:var(--surface);border:1px solid var(--line);border-inline-start:4px solid var(--c);border-radius:10px;padding:12px 14px}
+.meta{display:flex;flex-wrap:wrap;gap:8px;font-size:13px;color:var(--muted);align-items:center}
+.pill{color:var(--c);background:color-mix(in srgb,var(--c) 14%,transparent);border-radius:6px;padding:0 8px;font-weight:600}
+.score{margin-inline-start:auto;font-weight:600;color:var(--flare)}
+.item a{color:var(--ink);text-decoration:none;font-weight:600;display:block;margin-top:4px}
+.item a:hover{text-decoration:underline}
+.empty{color:var(--muted);padding:20px 0}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>رادار نفط العراق</h1>
+  <p class="sub">أخبار الشركات الأجنبية بحقول العراق، تتحدث تلقائياً كل 4 ساعات. <span id="status"></span></p>
+</div></header>
+<main class="wrap">
+  <div class="bar" id="chips"></div>
+  <div class="bar"><input id="q" type="search" placeholder="ابحث باسم شركة أو كلمة…"></div>
+  <div class="list" id="list"><p class="empty">جاري التحميل…</p></div>
+</main>
+
+<script>
+const CATS = {all:"الكل", hiring:"توظيف", contract:"عقد واتفاق", project:"مشروع", people:"أشخاص", risk:"مخاطر", general:"عام"};
+let rows = [], cat = "all", q = "";
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmt = ms => new Intl.DateTimeFormat("ar-IQ-u-nu-latn",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"}).format(new Date(ms));
+
+function renderChips(){
+  const el = document.getElementById("chips");
+  el.innerHTML = Object.entries(CATS).map(([k,v]) => `<button class="chip" data-k="${k}" aria-pressed="${k===cat}">${v}</button>`).join("");
+  el.onclick = e => { const b = e.target.closest("button"); if(b){ cat = b.dataset.k; renderChips(); render(); } };
+}
+function render(){
+  const t = q.trim().toLowerCase();
+  const list = rows.filter(r => (cat==="all"||r.category===cat) && (!t || (r.title+" "+r.company).toLowerCase().includes(t)));
+  document.getElementById("list").innerHTML = list.length ? list.map(r => {
+    const safe = /^https?:/.test(r.link) ? r.link : "#";
+    return `<article class="item" style="--c:var(--${CATS[r.category]?r.category:"general"})">
+      <div class="meta"><span class="pill">${esc(CATS[r.category]||"عام")}</span>
+        <span>${esc(r.company||"—")}</span><span>${esc(r.source)}</span><span>${fmt(r.ts)}</span>
+        <span class="score" title="درجة الأهمية">${esc(r.score)}</span></div>
+      <a href="${esc(safe)}" target="_blank" rel="noopener">${esc(r.title)}</a></article>`;
+  }).join("") : '<p class="empty">ماكو أخبار تطابق الفلتر.</p>';
+}
+document.getElementById("q").addEventListener("input", e => { q = e.target.value; render(); });
+renderChips();
+
+async function load(){
+  try{
+    const d = await (await fetch("news.json?t="+Date.now())).json();
+    rows = d.items || []; render();
+    document.getElementById("status").textContent = d.lastRun ? `آخر تحديث: ${fmt(Date.parse(d.lastRun))} · جديد: ${d.added}` : "";
+  }catch(e){ document.getElementById("list").innerHTML = '<p class="empty">ماكو بيانات بعد. أول تشغيل تلقائي راح يضيفها.</p>'; }
+}
+load(); setInterval(load, 10*60*1000);
+</script>
+</body>
+</html>

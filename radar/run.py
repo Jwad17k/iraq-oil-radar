@@ -126,12 +126,14 @@ def save_firestore(new, errors, scanned):
     print(f"Firestore: wrote {len(new)} items")
 
 
-def notify_telegram(new):
+def notify_telegram(new, test=False):
     token, chat = os.environ.get("TELEGRAM_BOT_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
     hot = [i for i in new if i["score"] >= config.NOTIFY_MIN_SCORE]
-    if not (token and chat and hot):
+    if test:  # manual check: send the top items whatever their score
+        hot = sorted(new, key=lambda x: -x["score"])[:3]
+    if not (token and chat and (hot or test)):
         return
-    lines = ["🛢️ رادار نفط العراق: أخبار مهمة جديدة"]
+    lines = ["✅ اختبار: الرادار متصل بتيليغرام" if test else "🛢️ رادار نفط العراق: أخبار مهمة جديدة"]
     for i in hot[:10]:
         lines.append(f"\n• [{i['category']}] {i['company'] or '—'} ({i['score']})\n{i['title']}\n{i['link']}")
     data = urllib.parse.urlencode({"chat_id": chat, "text": "\n".join(lines),
@@ -142,6 +144,7 @@ def notify_telegram(new):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--test-telegram", action="store_true", help="send a test message with the top items")
     args = ap.parse_args()
 
     items, errors = collect()
@@ -157,7 +160,7 @@ def main():
     new = save_json(items, errors)
     print(f"added {len(new)} new items")
     save_firestore(new, errors, len(items))
-    notify_telegram(new)
+    notify_telegram(items if args.test_telegram else new, test=args.test_telegram)
 
 
 if __name__ == "__main__":

@@ -70,8 +70,8 @@ def score_item(title: str, summary: str, published: datetime, now: datetime):
 
     if is_noise(text, category):
         return None
-    # keep: a tracked company in Iraq, OR any Iraq oil item about hiring
-    if not ((company and (iraq or company[1] == "ioc")) or (iraq and category == "hiring")):
+    # keep only Iraq items: a tracked company, or any hiring news
+    if not (iraq and (company or category == "hiring")):
         return None
 
     age_h = max(0.0, (now - published).total_seconds() / 3600)

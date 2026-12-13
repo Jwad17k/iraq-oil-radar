@@ -11,6 +11,7 @@ import json
 import os
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from calendar import timegm
@@ -35,10 +36,16 @@ def feed_urls():
         yield "en", url, url
 
 
-def fetch(url):
+def fetch(url, tries=3):
     req = urllib.request.Request(url, headers={"User-Agent": UA})
-    with urllib.request.urlopen(req, timeout=20) as r:
-        return feedparser.parse(r.read())
+    for attempt in range(tries):
+        try:
+            with urllib.request.urlopen(req, timeout=20) as r:
+                return feedparser.parse(r.read())
+        except urllib.error.HTTPError as e:
+            if e.code != 429 or attempt == tries - 1:
+                raise
+            time.sleep(10 * (attempt + 1))  # Google News rate limit: back off and retry
 
 
 def published_of(entry):
@@ -75,7 +82,7 @@ def collect():
                 "query": query, "published": pub.isoformat(), "ts": int(pub.timestamp() * 1000),
                 **result,
             })
-        time.sleep(1)  # be polite to Google News
+        time.sleep(3)  # be polite to Google News
     items.sort(key=lambda x: (-x["score"], -x["ts"]))
     return items, errors
 
@@ -127,7 +134,8 @@ def save_firestore(new, errors, scanned):
 
 
 def notify_telegram(new, test=False):
-    token, chat = os.environ.get("TELEGRAM_BOT_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
+    token = (os.environ.get("TELEGRAM_BOT_TOKEN") or "").strip()
+    chat = (os.environ.get("TELEGRAM_CHAT_ID") or "").strip()
     hot = [i for i in new if i["score"] >= config.NOTIFY_MIN_SCORE]
     if test:  # manual check: send the top items whatever their score
         hot = sorted(new, key=lambda x: -x["score"])[:3]
@@ -138,7 +146,12 @@ def notify_telegram(new, test=False):
         lines.append(f"\n• [{i['category']}] {i['company'] or '—'} ({i['score']})\n{i['title']}\n{i['link']}")
     data = urllib.parse.urlencode({"chat_id": chat, "text": "\n".join(lines),
                                    "disable_web_page_preview": "true"}).encode()
-    urllib.request.urlopen(f"https://api.telegram.org/bot{token}/sendMessage", data, timeout=20)
+    try:
+        urllib.request.urlopen(f"https://api.telegram.org/bot{token}/sendMessage", data, timeout=20)
+        print(f"Telegram: sent {len(hot)} items")
+    except urllib.error.HTTPError as e:
+        # 404 = bad token, 400/403 = wrong chat id or the user never pressed Start in the bot
+        print(f"Telegram ERROR {e.code}: check TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID", file=sys.stderr)
 
 
 def main():

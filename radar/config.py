@@ -64,8 +64,8 @@ EXTRA_FEEDS = [
 CATEGORIES = [
     ("hiring", 4, ["hiring", "vacanc*", "recruit*", "job", "jobs", "internship*", "graduate program",
                    "iraqi national", "توظيف", "وظائف", "تعيين", "فرص عمل", "تدريب", "خريجين"]),
-    ("contract", 3, ["contract*", "agreement*", "award*", "sign*", "mou", "deal*", "tender*",
-                     "عقد", "عقود", "اتفاق", "اتفاقية", "مذكرة تفاهم", "توقيع", "مناقصة", "إحالة"]),
+    ("contract", 3, ["contract*", "agreement*", "award*", "sign*", "mou", "deal*", "tender*", "stake*", "acquir*", "sold", "sell*",
+                     "عقد", "عقود", "اتفاق", "اتفاقية", "مذكرة تفاهم", "توقيع", "مناقصة", "إحالة", "حصة", "استحواذ"]),
     ("project", 2, ["project*", "field development", "start-up", "starts production", "pipeline",
                     "plant", "مشروع", "تطوير حقل", "افتتاح", "محطة", "أنبوب", "انبوب"]),
     ("people", 1, ["appoint*", "ceo", "country manager", "managing director", "minister",
@@ -75,7 +75,8 @@ CATEGORIES = [
 ]
 
 IRAQ_WORDS = ["iraq*", "basra*", "kirkuk", "erbil", "kurdistan", "missan", "maysan",
-              "dhi qar", "العراق", "البصرة", "كركوك", "أربيل", "اربيل", "كردستان", "ميسان", "ذي قار"]
+              "dhi qar", "qurna", "rumaila", "majnoon", "zubair", "halfaya", "nasiriyah", "ratawi",
+              "غرب القرنة", "الرميلة", "مجنون", "الحلفاية", "الناصرية", "العراق", "البصرة", "كركوك", "أربيل", "اربيل", "كردستان", "ميسان", "ذي قار"]
 
 # Titles with these words and no category hit are dropped (price chatter).
 NOISE_WORDS = ["brent", "oil price", "prices", "opec+", "أسعار النفط", "سعر برميل"]

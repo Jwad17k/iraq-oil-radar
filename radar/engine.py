@@ -19,8 +19,10 @@ def _norm(text: str) -> str:
 
 def _has(text: str, word: str) -> bool:
     w = _norm(word).strip()
-    if _LATIN.search(w):  # English: whole-word match, so "bp" never hits "bpd"
-        return re.search(rf"(?<![a-z0-9]){re.escape(w)}(?![a-z0-9])", text) is not None
+    if _LATIN.search(w):  # English: whole word, so "bp" never hits "bpd"; "recruit*" = any ending
+        stem = w.endswith("*")
+        w = re.escape(w.rstrip("*"))
+        return re.search(rf"(?<![a-z0-9]){w}" + ("" if stem else r"(?![a-z0-9])"), text) is not None
     return w in text      # Arabic: substring (prefixes like ال / و are common)
 
 

@@ -1,9 +1,39 @@
 {
- "lastRun": "2026-12-13T20:13:56.901662+00:00",
- "added": 7,
- "scanned": 7,
+ "lastRun": "2026-12-14T09:00:35.464486+00:00",
+ "added": 2,
+ "scanned": 2,
  "errors": [],
  "items": [
+  {
+   "id": "d56b7690833a76879259",
+   "title": "West Qurna 2: Lukoil says 75% sold - Oil & Gas Middle East",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9mTnd4RlBSTUstaXdhMHpNV0F1NTRJVkhqbEdkbF9RTDBjd0JjLUZMSTdQdHRTcUdzbzlyZFl0akcySlU0eFM2M1M5WC1yaDZRM05pNmQzU3dBRXN6aUl0Z0I3Q0I0dXR2b1ZFNk84M2JqTWNMREYzQVF2T0ZQZw?oc=5",
+   "source": "Oil & Gas Middle East",
+   "lang": "en",
+   "query": "Iraq oil contract",
+   "published": "2026-12-14T03:30:00+00:00",
+   "ts": 1797219000000,
+   "company": "Chevron",
+   "group": "ioc",
+   "category": "contract",
+   "score": 9,
+   "addedAt": "2026-12-14T09:00:35.464486+00:00"
+  },
+  {
+   "id": "6f0a0641e00a26ec41b3",
+   "title": "Exxon (XOM) Stock Could Be 36% Undervalued Despite Iraq Expansion Talks - Simply Wall St",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWlpXTW80ODI5cHlCOUVMS0FtanRlZ1lEQ0xwcmVZbzJrRkRRaDFmVUZNX0Q0VkhNbmpIakVZMDFQWGhEUnZyVGFDMnA2QjZDMmYtM2JOVjRsZzZGaTdSc0owTE5MQXBCcC00OHR5eWJTdEhvYU0ya1VkcjBsTWFXVHdUR0lyc2g1NGJxdnJuYjh3STFCT1lHVDctUE9QczJWTGVNTDJlengtM3prb3dxOEE1MjR0OG96VXNwaVBRNl9UZUFUNDZhMlRUNDJvZ9IB0wFBVV95cUxQR25sSlRERGNjRHpuWUROWVQ4Umw0RlR4OE1ILVA0Rm4xZW9POHFwend0ampEV1ZGRkNTeTVua3dydHpkWVZLVnZyd3BiUFZYSjUwOEFLUkVfeXVYQlMybWFBZV9Yd1E0bVZESFR4a1BoN0lKaUdZRmRjS18wLXBnNmZVNGxsWHRteWNxb0VtU0tBbDJrZHN1aWVKQmhWQ2cyS012LXdiRUpDU3NtMkgzTGVLdWZ5SEIwVDExRTE4OXRQUEhKSTdBOWlVUUlIZUN3aUVv?oc=5",
+   "source": "Simply Wall St",
+   "lang": "en",
+   "query": "Iraq oilfield",
+   "published": "2026-12-13T15:12:28+00:00",
+   "ts": 1797174748000,
+   "company": "ExxonMobil",
+   "group": "ioc",
+   "category": "general",
+   "score": 5,
+   "addedAt": "2026-12-14T09:00:35.464486+00:00"
+  },
   {
    "id": "a83481405d7c83e2db73",
    "title": "Lukoil Says It Sold West Qurna-2 Stake to Chevron as Iraq Negotiations Continue - Egypt Oil & Gas",

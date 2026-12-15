@@ -1,9 +1,24 @@
 {
- "lastRun": "2026-12-14T09:00:35.464486+00:00",
- "added": 2,
- "scanned": 2,
+ "lastRun": "2026-12-15T10:06:24.173280+00:00",
+ "added": 1,
+ "scanned": 1,
  "errors": [],
  "items": [
+  {
+   "id": "efe672ef18c8dda16da8",
+   "title": "Jo Academy Acquires Corrsy and Launches ULA Iraq",
+   "link": "https://www.iraq-businessnews.com/2026/12/15/jo-academy-acquires-corrsy-and-launches-ula-iraq/",
+   "source": "www.iraq-businessnews.com",
+   "lang": "en",
+   "query": "https://www.iraq-businessnews.com/feed/",
+   "published": "2026-12-15T00:33:04+00:00",
+   "ts": 1797294784000,
+   "company": "",
+   "group": "",
+   "category": "hiring",
+   "score": 11,
+   "addedAt": "2026-12-15T10:06:24.173280+00:00"
+  },
   {
    "id": "d56b7690833a76879259",
    "title": "West Qurna 2: Lukoil says 75% sold - Oil & Gas Middle East",

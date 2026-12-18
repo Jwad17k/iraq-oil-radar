@@ -1,9 +1,24 @@
 {
- "lastRun": "2026-12-18T15:01:52.968501+00:00",
+ "lastRun": "2026-12-18T20:32:18.325577+00:00",
  "added": 1,
- "scanned": 7,
+ "scanned": 5,
  "errors": [],
  "items": [
+  {
+   "id": "a161adda93b424df593a",
+   "title": "Iraq Reaches Terms With Exxon And Chevron On Major Projects - www.mees.com",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSVRpWUt4SnlnSFZPaHI1TU1BWnRoTHVwZHpJUlNvLWNxMW1EQU05cmlINzhJUzlZZVk4UjBXUGdEY1BsdmcwRk1WeENqLTM2QW8yT3pPZUo0Zk85M0ZFTFktZGxyN25Jdjc4MXUwUTFheTB0czJQeFpid2R2bllWM2hSQ2RNWmZuaXRYNjg0N1g4dE9NUEJTek9FV3p1WGFzYURzRGlEX2lGN2p5TXBqUFJKNFFYU1BUaTBRQ1l1c2dHVGR5bld6TV9kWTJfb0VlZXc?oc=5",
+   "source": "www.mees.com",
+   "lang": "en",
+   "query": "Iraq oil contract",
+   "published": "2026-12-18T16:34:21+00:00",
+   "ts": 1797611661000,
+   "company": "Chevron",
+   "group": "ioc",
+   "category": "project",
+   "score": 8,
+   "addedAt": "2026-12-18T20:32:18.325577+00:00"
+  },
   {
    "id": "8211acf69d3cfca877bd",
    "title": "Iraq signs preliminary terms with ExxonMobil and Chevron to expand Majnoon and West Qurna 2 - The Energy Year",

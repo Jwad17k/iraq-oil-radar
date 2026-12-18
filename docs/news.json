@@ -1,7 +1,7 @@
 {
- "lastRun": "2026-12-17T23:39:35.533958+00:00",
- "added": 4,
- "scanned": 24,
+ "lastRun": "2026-12-18T05:22:09.445233+00:00",
+ "added": 1,
+ "scanned": 19,
  "errors": [],
  "items": [
   {
@@ -33,6 +33,21 @@
    "category": "general",
    "score": 6,
    "addedAt": "2026-12-17T23:39:35.533958+00:00"
+  },
+  {
+   "id": "82da17e56ed1e5ae458e",
+   "title": "شيفرون تمضي نحو تطوير حقلين نفطيين في العراق باتفاقات تمهيدية جديدة - شفقنا العراق",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBIQ25tYzZwWjc0SndjNFVlMkZ1bVhFMVIyaEI4T3RfbGQ4NVN1SkU1cmVTM3RjU2djdUtHRHBNQkM0NEN0OU9IUi1XX2Y?oc=5",
+   "source": "شفقنا العراق",
+   "lang": "ar",
+   "query": "حقل نفطي شركة أجنبية العراق",
+   "published": "2026-12-17T20:05:18+00:00",
+   "ts": 1797537918000,
+   "company": "Chevron",
+   "group": "ioc",
+   "category": "contract",
+   "score": 11,
+   "addedAt": "2026-12-18T05:22:09.445233+00:00"
   },
   {
    "id": "8b79f1d053042447d508",

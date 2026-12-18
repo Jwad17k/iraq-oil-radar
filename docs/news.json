@@ -1,9 +1,24 @@
 {
- "lastRun": "2026-12-18T05:22:09.445233+00:00",
+ "lastRun": "2026-12-18T15:01:52.968501+00:00",
  "added": 1,
- "scanned": 19,
+ "scanned": 7,
  "errors": [],
  "items": [
+  {
+   "id": "8211acf69d3cfca877bd",
+   "title": "Iraq signs preliminary terms with ExxonMobil and Chevron to expand Majnoon and West Qurna 2 - The Energy Year",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQX3hYWHp2VzIxYVhTckJGU2s0YnMtQXpvTWg2UEFGd2ZydDhleHZaaUVVYkI0TzlIX0ExZ1E1Z1ZkQk1sMlMwb1hIWnpPRWFlWWNFemw2VUVQd2Npbld3QUVtWHhmUGFDRW1kUW9LdkJobFlNRmUxTzRXcUpWMHZ2WDlQVGJLRVVjOEpFU0s2cDNkVGp4eXhwM1NqTmQ3bWJKMEN3S21aRVhvLW56MlA5V0xGaDdKMzNkZVI2dEYwVkw?oc=5",
+   "source": "The Energy Year",
+   "lang": "en",
+   "query": "Basra Oil Company",
+   "published": "2026-12-18T10:24:52+00:00",
+   "ts": 1797589492000,
+   "company": "Chevron",
+   "group": "ioc",
+   "category": "contract",
+   "score": 9,
+   "addedAt": "2026-12-18T15:01:52.968501+00:00"
+  },
   {
    "id": "8b71a647caf643172ef4",
    "title": "Iraqi MP: Chevron deal wastes national wealth · Near East News - Yakın Doğu Haber",

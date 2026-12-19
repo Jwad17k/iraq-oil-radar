@@ -1,9 +1,24 @@
 {
- "lastRun": "2026-12-19T19:51:54.205634+00:00",
- "added": 4,
- "scanned": 5,
+ "lastRun": "2026-12-19T23:02:46.319740+00:00",
+ "added": 1,
+ "scanned": 6,
  "errors": [],
  "items": [
+  {
+   "id": "849b3daaf2eec42a1264",
+   "title": "بلومبرغ: العراق يغري \"إكسون\" و\"شيفرون\" بعقود نفط مجزية لزيادة الإنتاج - الشرق بلومبرغ",
+   "link": "https://news.google.com/rss/articles/CBMirANBVV95cUxNS1dfT3NvQi15OVhLRnlZQlZoLUZJcy1xckJkYWZtT2lEa2tyb2ZQMnpqWTJ0UEtJM3dIenBNX0ZiZXQxRHBIcXRObjZ0Z2RPU1BEUzBzbmdwOUs3OHN3bktIRHdFN3RJU3IwaEx3OFQ4dGRMZ0k3NHdQREJrV21tUGhXeXVPTFlfR2pVWjJkSkVBc2VBaUVCTHEzZE9YNURRWExISmJoRkI5U0U2Z21Kekt3THp0RVJ4cVpLdHVpZzhEQkR1SGcydHk4S2V0Tmw2akRkNGhjcmdSMEMyZzBJQkFpU0pGaXVZUTBpdVBKeVhuVUlOSU8yNThHRnBQbTlKeEZEbGZ3RmR4VmhKempLamJFUEFZcXFUSWVySmZyQ2hEMHBFOGk0YjNSeHdUSFBPZnhzQURiQzNaWVlUYlVkYmU4QmZNaHBmZXp4RmJiVkdCTVRSelZhQWxmemQ5Yy1vaHVOMXAyNDNPdnI3UEtJVWRReXN2MDk2OUhtNmxSRE1Fc3FkREVpekx5RFZUQWk4UU1pdFZlZ19CY2tZSmZmamdkTXdQUmNlX05DUw?oc=5",
+   "source": "الشرق بلومبرغ",
+   "lang": "ar",
+   "query": "شركة نفط البصرة عقد",
+   "published": "2026-12-19T18:16:47+00:00",
+   "ts": 1797704207000,
+   "company": "Chevron",
+   "group": "ioc",
+   "category": "contract",
+   "score": 9,
+   "addedAt": "2026-12-19T23:02:46.319740+00:00"
+  },
   {
    "id": "39bea081c4867f1e5ef3",
    "title": "Iraq Courts Exxon, Chevron With Profit-Sharing Deals - Newsmax",

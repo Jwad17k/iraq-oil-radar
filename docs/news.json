@@ -1,9 +1,24 @@
 {
- "lastRun": "2026-12-19T05:11:16.573805+00:00",
- "added": 0,
- "scanned": 4,
+ "lastRun": "2026-12-19T14:10:24.064213+00:00",
+ "added": 1,
+ "scanned": 2,
  "errors": [],
  "items": [
+  {
+   "id": "507a24974bcf8dcdd936",
+   "title": "Iraqi Drilling Company reaches 558 meters at Bai Hassan Well 202 under ZPEC-BP project - IraqiNews",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOFZ4eHg3Y1J2NGdtZTZIZkZ2UUZ4aDROR1JHQU8xVnFrT0VHZUZSVmtva1ZZTlFOa2dZTkNCeHVoSmVqbFZGX3lrSlFScGlUcVdsTmViRU85dXVUMW4tSk94VmFnclptajJuaDFEVTZWUG9BQmpXa2JTWGdtbTZHUVZWYmpfR3V0NURMeUYxYWpmVjhLOUtUaWZvdm9GcHRxaEdrSk4yTGJWcmo3MEdOVHA3WFhGQQ?oc=5",
+   "source": "IraqiNews",
+   "lang": "en",
+   "query": "Iraq oil contract",
+   "published": "2026-12-19T12:39:46+00:00",
+   "ts": 1797683986000,
+   "company": "BP",
+   "group": "ioc",
+   "category": "project",
+   "score": 8,
+   "addedAt": "2026-12-19T14:10:24.064213+00:00"
+  },
   {
    "id": "a161adda93b424df593a",
    "title": "Iraq Reaches Terms With Exxon And Chevron On Major Projects - www.mees.com",

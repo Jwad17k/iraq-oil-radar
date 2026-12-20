@@ -1,9 +1,54 @@
 {
- "lastRun": "2026-12-20T14:33:41.534800+00:00",
- "added": 10,
- "scanned": 18,
+ "lastRun": "2026-12-20T20:05:07.420323+00:00",
+ "added": 5,
+ "scanned": 16,
  "errors": [],
  "items": [
+  {
+   "id": "b80de95cc935a68057dd",
+   "title": "Iraq turns to ExxonMobil and Chevron in ambitious plan to more than double oil production - BGNES",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTjZXNlptM09sb1J1YWJULUFsTmJRdFpmSDMxZ3ZqSHBXZTJ2aHI0M1U2cVdlYkJpaDZXRmpLcmd1dE1RQ3ppTmZQcm1qU1hFSURHbllJYTdBV3haRVpXdzd4YllJMUk4T3BTZVpXSW5wVVFENUZvazhvMU5CdEQyQ3BLNl9IeHRPdURjeGY5N3lDX0Nnd0xUbnNPQmhLWk9pZnR1NlpXRmd4X1B3SFFVaWVYOUxmQjJDTEE?oc=5",
+   "source": "BGNES",
+   "lang": "en",
+   "query": "Iraq oil contract",
+   "published": "2026-12-20T19:08:12+00:00",
+   "ts": 1797793692000,
+   "company": "Chevron",
+   "group": "ioc",
+   "category": "general",
+   "score": 6,
+   "addedAt": "2026-12-20T20:05:07.420323+00:00"
+  },
+  {
+   "id": "b1bd7f8c801fd167345b",
+   "title": "TotalEnergies and ConocoPhillips CEOs return to Baghdad for oil investment talks - IraqiNews",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNGVXX2NIaWpMUUd4Z251NUVIc3d6M3R1TFVmNHBaOU1fd25ILWZ4SzhoS0FEQjdzT3JfaTZaYXpGRzRDWVZqZ1Jsb0JuWXAyUkNkYTBMaGhmdTZ3Rk0xYWxCQ3R1a2YyVXJ3aU1JcEZUQXpVb1A3NUFoWWNRU1dFdW1aTWNlYzhNOXJaOHZUS3BOTUFUSjdoRjJEemtVM1BNUUlVcnowbEd0QTBwa0xycXhR?oc=5",
+   "source": "IraqiNews",
+   "lang": "en",
+   "query": "Iraq oil contract",
+   "published": "2026-12-20T18:55:18+00:00",
+   "ts": 1797792918000,
+   "company": "TotalEnergies",
+   "group": "ioc",
+   "category": "general",
+   "score": 6,
+   "addedAt": "2026-12-20T20:05:07.420323+00:00"
+  },
+  {
+   "id": "7c466ecc568d944e1e05",
+   "title": "Iraq Clears Preliminary Oilfield Deals for Exxon and Chevron Tied to Oil Prices. With Crude Sliding, That Cuts Both Ways - TIKR.com",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYWtLSjJ0dW1PS1VWWmZKMFl0Q0laMzA5RkdnbUt2c2kyQmN4ZjFIX3pFWkwyaXJoekZuc0JjaURoYUZTd21kRXpDZ0pyNFBNa1NUcmtSZ3o0cEJXdzRaTlRhRFNyZ2w5WFNaaVVIXzRVRXdwbFFQTWd1QWJ0dkg4blpXZHA1S0pqRDVNdkZNb25HOElFUkkwYzNmZzBqR1p2alZxbXQ1ZWxjZ01mLTlrUElzX3BEa29VQ1RleHRzcFBLMmtBWVc3eWVpNll5dTlkUElTakxyWnp0SUJN?oc=5",
+   "source": "TIKR.com",
+   "lang": "en",
+   "query": "Iraq oil contract",
+   "published": "2026-12-20T14:15:30+00:00",
+   "ts": 1797776130000,
+   "company": "Chevron",
+   "group": "ioc",
+   "category": "contract",
+   "score": 9,
+   "addedAt": "2026-12-20T20:05:07.420323+00:00"
+  },
   {
    "id": "9902c087d7dd0912fe72",
    "title": "Iraq reaches preliminary agreements with ExxonMobil and Chevron - Muslim Network TV",
@@ -65,6 +110,21 @@
    "addedAt": "2026-12-20T14:33:41.534800+00:00"
   },
   {
+   "id": "77f50535c0ddd20aedf2",
+   "title": "العراق يفتح حقوله أمام \"إكسون\" و\"شيفرون\" بحوافز جديدة - اندبندنت عربية",
+   "link": "https://news.google.com/rss/articles/CBMizwRBVV95cUxQU1hyU09KLWp1SlV0a09vUkhkODhwVE9NQ0FDWjBwMUN3LVc2M0NsWm1naXJMUDBuZWVnbExQczFNVE83cVo1M3NXeDBPWXZOVlNwaVo2OFduVzJfeGlGTlRmQ2E2VUZzUHozZ0lXNU5wNGRhbWhGcEVnNFVPSDUxYWJQbFRtaW9BR1NCQUJ2OXRkMjVGQ2M1a0c2YmVGMkozLTZlUkFxczUzQy00OUIta2doVmVZR0dwX19PX1lfVDhWLUQyZTJ2cUhLc2pSTEtCLTJXN2R3VHU2YUc2NFZlNUhiV0Q2QUpzVUhCaUZiZHhjZ1R3Mm1hcE1UWTVfX3BHc2N0alh3c2JwNUltQzJ6Q1JYNVhNLVY2MlJwWUY0WWpaWlJuOG4wczN2Q3lrbWhWdVlWOU56YmhNRTJYR0tTVjNPclJpU2NRdG1idG9RMWpraTBKTnRNX01xZVJQcTBHVHBPS1NSallmSFNqYXhkVVBnVUUyR2JMNDlFeWxJR1ZsazJBUkZNbmhvWE9DTG1xd3Y0SjFMOHhmNzYtaVp4M0FSeEllZWN3OC03V2pwU2IyVUJIZG43X0xYQl9EV0VhalFKZ2tIVkV0UVdwaFVwbWM0Q2NIM1I0dEdZN0pvVUtCdGo0Y29NQk04anFSODBZd1c2M2c5WlROVjEyUTRURTgzZm1NcGJteklYbGtIcWpULWZ3NkdhNUZYZEhMNTl6SGhzNzhGLVJoVUZ0bzBxVHRMaFRXUUl4eUJKOWpTT0ItNVJ3bjBTanFvZVVDNGc?oc=5",
+   "source": "اندبندنت عربية",
+   "lang": "ar",
+   "query": "شركة نفط البصرة عقد",
+   "published": "2026-12-20T11:15:07+00:00",
+   "ts": 1797765307000,
+   "company": "Chevron",
+   "group": "ioc",
+   "category": "general",
+   "score": 6,
+   "addedAt": "2026-12-20T20:05:07.420323+00:00"
+  },
+  {
    "id": "ea2462e9879ed8166e2f",
    "title": "العراق يفتح حقوله أمام \"إكسون\" و\"شيفرون\" بحوافر جديدة لإغراء عمالقة ال - اندبندنت عربية",
    "link": "https://news.google.com/rss/articles/CBMisgVBVV95cUxQTEtzTnJTSVpZNHFYSm9JS09fWkZ0aTlVNktuOTdiWWZaZDV5RFF5OVI5ZDNGVFpoOHp0QURIQkNKcnFJbkhOUUpTcURDaURsZmwyOGJ3a0E4dmg3SlIzUktDZnFyZU9lMGQwTldsU3h3djFBSTNXWGxmdENVRjY4cG9UeTVuMnFVeGtxS3BUYzVSNVhEc2xZcVFnOHRuNVBWWHV2S2R3ZTdpcXJ4U21XbVMzWU9VeGZVYTBVLUczMnhUWUI2WHdSZmIwUE9ZNUVqLUFFbkIwWFBYQXNWeWdJbTFyWUtKWFNlUHpoV0FRT1gxdkRKbEZlYTBtRXRHZHE1LUJKYlNlWlUyZktOMENYVk14R1RGaE9JcmtENGtRYjg2WE5KaThKeFRHcXg3ZlRkOWU4WnRfU2gweXR4d2RaMHEyc2dqMlVCN3NMblZlVWl5dVFlYW9NX01GMUptZ1lXZnEwOW5pZmd2T0VhbXhhT1oxVHE1alhpOFpLalQ2amh4YkM4M3ZSbHFBWjRGZDRObkh3SW5QelFjb3RabmsxbGFaUmJzcEE2eFd5aGhrbHFNVmFWQkRhcXA2RDluckh4Y1FYZ05PQUk4MU5vZTA0WjZ2SkJ5UnQ1ZUVkSW1JQzNKMzRsWlVhMDFmaURCcWR0aFpSXzdvS2kzUERFNXd0anFyWThnaDdOcEwzSGdBNkR2V3VzZDVveTVJcFlEdUhIN2xDX2dGX2puOTVRbTE1ZUtRN1lpUlZqdjBzU2hkR0F1WVYxc0ZJbzJGUWVtNjd0dHlKQzZNU2lnaDdYbGREMUNvMTZqMnNJN0tqVnpfR2p1dThKUFZrM0tHTGoxOE9vazEwYUUwWmdza1pBekZPSS02VmNaQ0FhNTBWZi1CTktkdk9SZzRpdTc0ejJCMnY3cmc?oc=5",
@@ -78,6 +138,21 @@
    "category": "general",
    "score": 6,
    "addedAt": "2026-12-20T14:33:41.534800+00:00"
+  },
+  {
+   "id": "c5668286ade839c60f81",
+   "title": "بلومبرغ: العراق يغري “إكسون” و”شيفرون” بعقود نفط مجزية لزيادة الإنتاج - میدل ایست نیوز",
+   "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPRFE5SWJVakNQNUVudnA2S2Q3YV9FYmkxaFA2b0R1Si16bzByYlc1bUNEX0d6WkNWOHhCYnBKWDJLTUljSDBEUkZ2ZlhBQ3VIUUliSUUzNzFRTllCU0dPWklGeVFxS0NjVUpjQlNmR1JtVWdKN3E0Y3NJTkJYYXVpX0wxZ3Q3ejVOb2U1VHRVQzVIWHBWb21VRkZIb2dvNTF3RzB4ekIzQ2t2d2ZhV1FMUTR2SkREYVdLZ2phTTFWQWlTZ1NXQXFFdU43b091bWxPMTVlSnRiSEhRaEV5WjFmc2RpY0U4VWEyRUN5Wkd3MGs5ZmZKQmVSWno2QlJBcWhKNGlkb0dXX1JBUW5PM2FLc1FLLUhBSWR4LTNpNGpUWDdyby1HMHBfUUJOcDVSRlNPLTN5WUVpajJJNEVRSmdyUjdmbW5GbUJ1UGc?oc=5",
+   "source": "میدل ایست نیوز",
+   "lang": "ar",
+   "query": "شركة نفط البصرة عقد",
+   "published": "2026-12-20T08:29:56+00:00",
+   "ts": 1797755396000,
+   "company": "Chevron",
+   "group": "ioc",
+   "category": "contract",
+   "score": 9,
+   "addedAt": "2026-12-20T20:05:07.420323+00:00"
   },
   {
    "id": "0c2f1e33e9df1cc4a671",

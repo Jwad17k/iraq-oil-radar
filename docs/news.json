@@ -1,9 +1,24 @@
 {
- "lastRun": "2026-12-20T20:05:07.420323+00:00",
- "added": 5,
- "scanned": 16,
+ "lastRun": "2026-12-20T23:34:40.767841+00:00",
+ "added": 1,
+ "scanned": 15,
  "errors": [],
  "items": [
+  {
+   "id": "d7bc02e66712426a56fc",
+   "title": "Iraq turns to ExxonMobil and Chevron in ambitious plan to more than double oil production - BGNES",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeml5MXZZeEZEcjJfRlNKQ0hkMThZX25NN2VWbFZ5YUM1MzFjdGxfRGRWbHRxYnNqZEtKWkNtWjdFaDBXRUE3NXI4enAtUzVZVERkajFsY3hfcUR5UFNfZXVkU1FEZVZXUUJVZlpsak9LbjNMbk9wQUVQVFBJMVduNmhJVUNrUEc2Mmpabms2amx4NFJQdkFvMXp5aVFhVktXT2ZiVXVYSnVLS1JVcDh4ZmpqSXRGMVN3c01z?oc=5",
+   "source": "BGNES",
+   "lang": "en",
+   "query": "Iraq oil contract",
+   "published": "2026-12-20T19:08:12+00:00",
+   "ts": 1797793692000,
+   "company": "Chevron",
+   "group": "ioc",
+   "category": "general",
+   "score": 6,
+   "addedAt": "2026-12-20T23:34:40.767841+00:00"
+  },
   {
    "id": "b80de95cc935a68057dd",
    "title": "Iraq turns to ExxonMobil and Chevron in ambitious plan to more than double oil production - BGNES",

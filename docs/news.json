@@ -1,7 +1,7 @@
 {
- "lastRun": "2026-12-20T23:34:40.767841+00:00",
+ "lastRun": "2026-12-21T05:40:15.952706+00:00",
  "added": 1,
- "scanned": 15,
+ "scanned": 12,
  "errors": [],
  "items": [
   {
@@ -33,6 +33,21 @@
    "category": "general",
    "score": 6,
    "addedAt": "2026-12-20T20:05:07.420323+00:00"
+  },
+  {
+   "id": "a1ca9faebfd6149f5607",
+   "title": "Iraq woos ExxonMobil, Chevron with profit-sharing terms as OPEC tensions rise - IntelliNews",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTzBXUHpNbHp5TkNTQkpEb0phUUxhUVpYNmdJS1RuNUUxTEpFTGVweVN6YUY4eUlkQ0tIbzFJY2tGbElrWEdvTVZ2OGU4YnZVWWlHb1VycXVoSW5mM3BjVFlJYzdtRzNNM19JT0N4MGNoQ0hUV1RUS0xQNjlPMWdta2hscVcwaGRnNVk5V09NR1JpaElETktjS2l0a3ZqMmVpWkdDdENFbHM?oc=5",
+   "source": "IntelliNews",
+   "lang": "en",
+   "query": "Basra Oil Company",
+   "published": "2026-12-20T19:02:25+00:00",
+   "ts": 1797793345000,
+   "company": "Chevron",
+   "group": "ioc",
+   "category": "general",
+   "score": 6,
+   "addedAt": "2026-12-21T05:40:15.952706+00:00"
   },
   {
    "id": "b1bd7f8c801fd167345b",

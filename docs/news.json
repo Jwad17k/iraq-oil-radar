@@ -1,9 +1,39 @@
 {
- "lastRun": "2026-12-21T17:56:07.026942+00:00",
- "added": 6,
- "scanned": 10,
+ "lastRun": "2026-12-22T02:09:40.704985+00:00",
+ "added": 2,
+ "scanned": 7,
  "errors": [],
  "items": [
+  {
+   "id": "fe2c99ee3eb4e1af2f72",
+   "title": "Iran Cuts Gas to Central Iraq",
+   "link": "https://www.iraq-businessnews.com/2026/12/22/iran-cuts-gas-to-central-iraq/",
+   "source": "www.iraq-businessnews.com",
+   "lang": "en",
+   "query": "https://www.iraq-businessnews.com/feed/",
+   "published": "2026-12-22T01:10:41+00:00",
+   "ts": 1797901841000,
+   "company": "Dana Gas / Pearl",
+   "group": "ioc",
+   "category": "risk",
+   "score": 7,
+   "addedAt": "2026-12-22T02:09:40.704985+00:00"
+  },
+  {
+   "id": "9fc46d2a0afd1319cd93",
+   "title": "الأسدي يبدي ملاحظات على عقود شيفرون وتحذيرات من تأثيرها على حصة العراق في أوبك - وكالة فيديو الإخبارية",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ZdkNFRDFTUTRSbGNDTHRxdGdkcndYamNzTWMyMW5RUklFQl9wR0dBeFE0V0tYMVA2TWFZZk5UdDF4bmxkSlg3MGVGOFJyUUow?oc=5",
+   "source": "وكالة فيديو الإخبارية",
+   "lang": "ar",
+   "query": "شركة نفط البصرة عقد",
+   "published": "2026-12-21T19:05:06+00:00",
+   "ts": 1797879906000,
+   "company": "Chevron",
+   "group": "ioc",
+   "category": "contract",
+   "score": 9,
+   "addedAt": "2026-12-22T02:09:40.704985+00:00"
+  },
   {
    "id": "c2758e4951be19bd1f21",
    "title": "من خلال عقود “تقاسم أرباح” مع “اكسون وشيفرون” الامريكيتين .. العراق يسعى لانتاج 10 مليون برميل - NIRIJ",

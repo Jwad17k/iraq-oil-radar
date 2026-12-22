@@ -1,7 +1,7 @@
 {
- "lastRun": "2026-12-22T02:09:40.704985+00:00",
- "added": 2,
- "scanned": 7,
+ "lastRun": "2026-12-22T11:36:28.850600+00:00",
+ "added": 1,
+ "scanned": 6,
  "errors": [],
  "items": [
   {
@@ -18,6 +18,21 @@
    "category": "risk",
    "score": 7,
    "addedAt": "2026-12-22T02:09:40.704985+00:00"
+  },
+  {
+   "id": "be890706dbc2088592fb",
+   "title": "Iraqi politician Asadi warns Chevron deals could hurt Iraq's OPEC share - وكالة فيديو الإخبارية",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWjVDMFdjOEVGSTlDNk9DaERPVjBCQnQ3NHRWU2RleFg5WG95c3JZbjBwMVpqczF3Y1piRlk4YnZWaVVySDNjWjZKUTlpZmwzSXlmRzR4clJsWDZkcTN4WnBYNC1GYm9HZi1yWXVRdzhuNlljNUxheDhTbTJsNXF4Y1lSLUtvajJBYlExTzM5R3MyZHI3QlU2MEtlT0tCZHV4Tzhz?oc=5",
+   "source": "وكالة فيديو الإخبارية",
+   "lang": "en",
+   "query": "Iraq oil contract",
+   "published": "2026-12-21T19:05:06+00:00",
+   "ts": 1797879906000,
+   "company": "Chevron",
+   "group": "ioc",
+   "category": "contract",
+   "score": 8,
+   "addedAt": "2026-12-22T11:36:28.850600+00:00"
   },
   {
    "id": "9fc46d2a0afd1319cd93",

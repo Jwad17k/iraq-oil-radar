@@ -1,9 +1,39 @@
 {
- "lastRun": "2026-12-23T00:30:19.580313+00:00",
- "added": 1,
- "scanned": 3,
+ "lastRun": "2026-12-23T11:29:36.251376+00:00",
+ "added": 2,
+ "scanned": 4,
  "errors": [],
  "items": [
+  {
+   "id": "80a63acb05bb08ffdeb5",
+   "title": "Key facts: Eni completes Crown's Iraq asset buy; Zabazaba FID expected by March 2027 - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSm52akZRTEZJZzBnSHBZQjlVNXlPTndOd0FVTUdjUk96OS1rQmx2NEEyV085TUdXYlNpc0pXekZQNno4VDhlajJDbEwzYWw3a3RGOVp2LVJaLVNPQ3BTeWpJREs2SmZLYzhjTVUyeHdHUjBxbGhqbjVCWkJRMzRVMUdZUnFtUGU5QVh0b0JHQkUyQUh5SnZoUTNUYVZmN0JQN2JNWE5YZEM1SXMzTzBTcThMWXRSaHhqQ3pCclM3YnNYRmpqTXQ4ZnM1ZnJkcEJLWVp0bDZnWms4X0F1?oc=5",
+   "source": "TradingView",
+   "lang": "en",
+   "query": "Iraq oilfield",
+   "published": "2026-12-23T08:00:00+00:00",
+   "ts": 1798012800000,
+   "company": "Eni",
+   "group": "ioc",
+   "category": "general",
+   "score": 6,
+   "addedAt": "2026-12-23T11:29:36.251376+00:00"
+  },
+  {
+   "id": "4d9746bd04c34b4deb5d",
+   "title": "ConocoPhillips Joins BP in Iraq as Baghdad Seeks More US Energy Investment - EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVGtXMmtNWFJ0azJ5cGN1N1pycEJuMmN0aFFkOU9FU2tqamN2VGoxcXVlVUxXeWxCanlTSEE3M0dJenItME5BczctT0pYTng4aGNIUlJPWUJxend3NXJoLVd5XzJ5bGRsT0F2MVlVaTJmLVZnb1RrR0I5bmxXTzN3UHFJTGpNbzlEaUx3cWdTa3VkdFA5OVhVVWMyWjZ6dGdWVUZyX01DbTc?oc=5",
+   "source": "EnergyNow.com",
+   "lang": "en",
+   "query": "Iraq oil contract",
+   "published": "2026-12-22T18:59:18+00:00",
+   "ts": 1797965958000,
+   "company": "BP",
+   "group": "ioc",
+   "category": "general",
+   "score": 5,
+   "addedAt": "2026-12-23T11:29:36.251376+00:00"
+  },
   {
    "id": "3555adf7c7801f794a57",
    "title": "عقد أميركي بـ30 مليون دولار يشمل العراق لتطوير برامج التدريب الجوي - هذا اليوم",

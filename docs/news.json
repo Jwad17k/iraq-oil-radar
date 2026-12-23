@@ -1,8 +1,19 @@
 {
- "lastRun": "2026-12-23T11:29:36.251376+00:00",
- "added": 2,
- "scanned": 4,
- "errors": [],
+ "lastRun": "2026-12-23T19:02:10.797823+00:00",
+ "added": 0,
+ "scanned": 1,
+ "errors": [
+  "Iraq oil contract: HTTP Error 503: Service Unavailable",
+  "Basra Oil Company: HTTP Error 503: Service Unavailable",
+  "Iraq oilfield: HTTP Error 503: Service Unavailable",
+  "Kurdistan oil company: HTTP Error 503: Service Unavailable",
+  "Iraq oil jobs: HTTP Error 503: Service Unavailable",
+  "Iraq gas project: HTTP Error 503: Service Unavailable",
+  "Chevron Iraq: HTTP Error 503: Service Unavailable",
+  "ExxonMobil Iraq: HTTP Error 503: Service Unavailable",
+  "TotalEnergies Iraq: HTTP Error 503: Service Unavailable",
+  "BP Iraq Kirkuk: HTTP Error 503: Service Unavailable"
+ ],
  "items": [
   {
    "id": "80a63acb05bb08ffdeb5",

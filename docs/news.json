@@ -1,9 +1,24 @@
 {
- "lastRun": "2026-12-24T00:21:56.767095+00:00",
- "added": 0,
+ "lastRun": "2026-12-24T11:29:15.513063+00:00",
+ "added": 1,
  "scanned": 2,
  "errors": [],
  "items": [
+  {
+   "id": "b4c2c4b70ed0c52ced14",
+   "title": "Iraq's higher education ministry issues rules for postgraduate students who signed job contracts - وكالة فيديو الإخبارية",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTmRQTGxhb0FSQmxkWHJzTVItOUd6RkxRczJBT2FnOUhESHpmaUxHVGFBbU5DVFI0azRBUDdfbjZGZ2RBR1hYQV9WcHBaVWZUN1FzdVZJTnBEZ3Z1T29fWjQ5VnlPT2pwZ3luZWRFcE5sbEdqdVlEa0pNclhTY3BaZzN1SEVSQjhQSXFkTi1ZelVub3hPaGpHX2NIRWVpZnR6TXpqWXpOcUFMcjF3M3JGbXBRWFZDOGpmeHR1ay1jQQ?oc=5",
+   "source": "وكالة فيديو الإخبارية",
+   "lang": "en",
+   "query": "Chevron Iraq",
+   "published": "2026-12-23T11:52:11+00:00",
+   "ts": 1798026731000,
+   "company": "",
+   "group": "",
+   "category": "hiring",
+   "score": 9,
+   "addedAt": "2026-12-24T11:29:15.513063+00:00"
+  },
   {
    "id": "80a63acb05bb08ffdeb5",
    "title": "Key facts: Eni completes Crown's Iraq asset buy; Zabazaba FID expected by March 2027 - TradingView",

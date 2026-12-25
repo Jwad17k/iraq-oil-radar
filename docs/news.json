@@ -1,9 +1,24 @@
 {
- "lastRun": "2026-12-25T15:44:08.462842+00:00",
- "added": 0,
- "scanned": 0,
+ "lastRun": "2026-12-25T21:19:37.469824+00:00",
+ "added": 1,
+ "scanned": 1,
  "errors": [],
  "items": [
+  {
+   "id": "68ae55d20da000ae89fc",
+   "title": "موظفو شركة Kent في حقل الرميلة يناشدون الزيدي التدخل لمنع تسريح أكثر من 350 موظفاً عراقياً - الواجهة - المربد",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5a0J3aFFHRldRLTBRMFJGYmZESi0zMHFkZXBuZmJDZEhROHExZHluZkpST1pBQjJRNk5hUHR2QzFUYkdDbWg4LXF3NzNlS29S?oc=5",
+   "source": "الواجهة - المربد",
+   "lang": "ar",
+   "query": "شركة نفط البصرة عقد",
+   "published": "2026-12-25T17:07:26+00:00",
+   "ts": 1798218446000,
+   "company": "BP",
+   "group": "ioc",
+   "category": "risk",
+   "score": 7,
+   "addedAt": "2026-12-25T21:19:37.469824+00:00"
+  },
   {
    "id": "f253606b9355e5d748f9",
    "title": "اتحاد نقابات العمال بالبصرة للمربد: أكثر من 1200 عامل في غرب القرنة 2 يلوّحون بالإضراب بسبب تأخر مستحقاتهم المالية - الواجهة - المربد",

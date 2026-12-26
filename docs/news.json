@@ -1,9 +1,39 @@
 {
- "lastRun": "2026-12-26T14:55:25.786851+00:00",
- "added": 0,
- "scanned": 2,
+ "lastRun": "2026-12-26T20:08:41.456337+00:00",
+ "added": 3,
+ "scanned": 4,
  "errors": [],
  "items": [
+  {
+   "id": "64ce05d32b0677b74265",
+   "title": "PetroChina says Halfaya gas plant running steadily, Atawi project continues - وكالة فيديو الإخبارية",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYkZBSldCLWpMYTdDVjlqXzN1Xy1lLVl2OWtyNVBrdzE2NUVPVkFlLXRTaVNadXp2VUJFOGcwbjBLa2lhUWZSMVBQTm1hU0VLYnNwYk9OQlBPdkd2TTFBQjVUZzVUV3lxWXRCeVh3TjZLRWNoRlk3aHNiUnRMcWktZ3Y0NklNbUVrT0pfVXJGT2lFZGt6TVVCOUdtMjg5SjJINjlpcg?oc=5",
+   "source": "وكالة فيديو الإخبارية",
+   "lang": "en",
+   "query": "Iraq oil contract",
+   "published": "2026-12-26T17:06:23+00:00",
+   "ts": 1798304783000,
+   "company": "PetroChina / CNPC",
+   "group": "ioc",
+   "category": "project",
+   "score": 8,
+   "addedAt": "2026-12-26T20:08:41.456337+00:00"
+  },
+  {
+   "id": "670f6b206fe8a8ef9df8",
+   "title": "شركة بتروتشاينا تصدر تقريرا حول المسؤوليات الإجتماعية لمؤسساتها في العراق - Azzaman",
+   "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPOUtla0wtRFJXeThZTnU0aS15LVpFdEN0S0V2LVpiQjRkeVg4d3JEWGdqclRuNEZEM09LYTJTTEpHVVFURkpudFM0SFVDWnhOOUwzSTF4eVA2ck5EV3Y3RjQwdkJkZU9zWk1YR2dvZW1WQjg4ZmFyWkZxLXloRlR1aVQ4YS1JUWJyTGdwckl5cnRYajlYNTNyTmdVRTdMU2ZkOGd6aE5sbzkxdXJkcnZNQjBTS2JDODdoamNjaERmUDcwcF8tNWxnQ1kyUGxEdVBLdDFYeGQtZjhETVBnUUZjOEIxVFVvZFA3YlAyNk90N3doSjhvOFB5Z0M3TzNyUXBvRk9zZ2xfOFROOVo4NFZneEY2cUlZNDg0Wng3UFJ0V3VvbnVsMUFlb0dtY2RTbHlfWUEyYVd0QWJQenRhczFTcVFtX3c?oc=5",
+   "source": "Azzaman",
+   "lang": "ar",
+   "query": "شركة نفط البصرة عقد",
+   "published": "2026-12-26T15:35:44+00:00",
+   "ts": 1798299344000,
+   "company": "PetroChina / CNPC",
+   "group": "ioc",
+   "category": "general",
+   "score": 6,
+   "addedAt": "2026-12-26T20:08:41.456337+00:00"
+  },
   {
    "id": "cf34de1919dfaa6e25ec",
    "title": "Carrefour Retail Assets in Iraq Acquired by Nass Al Iraq Holding",
@@ -18,6 +48,21 @@
    "category": "hiring",
    "score": 10,
    "addedAt": "2026-12-26T05:52:19.724838+00:00"
+  },
+  {
+   "id": "3207760e72b589494dac",
+   "title": "PetroChina: We Are Working on Developing Eco-Friendly Oil Fields in Iraq » Iraqi News Agency - وكالة الانباء العراقية (واع)",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQU19tTjF2VkZDMGdQTl9IVWZESEVzNjJoTFBTUHJWbmVPa1AxdWNxUTM2VlVjMkU4TktkSlFaU0tKYnFyZEhBMXJGb2dmMkdRSlJTRHBvU3oxR1RnUUt5Y0h4eTZ0R3R4bmdVUV9DdVJoaVNMR0tKZG9hUmlEWDE4Z1ZsYzlIbE5oQVJtT0diTW5FSEVua05vM0hGY3Q3bHRhSDZGY3NVaExLdEt0?oc=5",
+   "source": "وكالة الانباء العراقية (واع)",
+   "lang": "en",
+   "query": "Iraq oilfield",
+   "published": "2026-12-25T20:09:31+00:00",
+   "ts": 1798229371000,
+   "company": "PetroChina / CNPC",
+   "group": "ioc",
+   "category": "general",
+   "score": 5,
+   "addedAt": "2026-12-26T20:08:41.456337+00:00"
   },
   {
    "id": "68ae55d20da000ae89fc",

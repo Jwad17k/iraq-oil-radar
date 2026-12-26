@@ -1,9 +1,24 @@
 {
- "lastRun": "2026-12-25T21:19:37.469824+00:00",
+ "lastRun": "2026-12-26T05:52:19.724838+00:00",
  "added": 1,
- "scanned": 1,
+ "scanned": 2,
  "errors": [],
  "items": [
+  {
+   "id": "cf34de1919dfaa6e25ec",
+   "title": "Carrefour Retail Assets in Iraq Acquired by Nass Al Iraq Holding",
+   "link": "https://www.iraq-businessnews.com/2026/12/26/carrefour-retail-assets-in-iraq-acquired-by-nass-al-iraq-holding/",
+   "source": "www.iraq-businessnews.com",
+   "lang": "en",
+   "query": "https://www.iraq-businessnews.com/feed/",
+   "published": "2026-12-26T01:52:23+00:00",
+   "ts": 1798249943000,
+   "company": "",
+   "group": "",
+   "category": "hiring",
+   "score": 10,
+   "addedAt": "2026-12-26T05:52:19.724838+00:00"
+  },
   {
    "id": "68ae55d20da000ae89fc",
    "title": "موظفو شركة Kent في حقل الرميلة يناشدون الزيدي التدخل لمنع تسريح أكثر من 350 موظفاً عراقياً - الواجهة - المربد",

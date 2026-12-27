@@ -1,9 +1,24 @@
 {
- "lastRun": "2026-12-27T15:21:59.746385+00:00",
- "added": 3,
- "scanned": 6,
+ "lastRun": "2026-12-27T20:40:51.591811+00:00",
+ "added": 1,
+ "scanned": 5,
  "errors": [],
  "items": [
+  {
+   "id": "57d2bbfe0e6d0758db9d",
+   "title": "Chevron (CVX) Finalizes Iraq West Qurna 2 Deal With 800,000 Barrel Capacity Target - Simply Wall St",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbzRxRW5jTGtBTHpPVXdqUF8zd0JENHFhLTdudlVNTE1hMkhCNzRJaHZYczhnZ3BhNXdEdy1oa19fQVBKWWFHUEJkMVJmdWtfdGU4S3BmWUx6UHltdUVBZlJHbC1qcTJJdkd6elJNaTRkSy03TzU2bW9jLXNnbkRjM0JnS1JrcFhGV0VxWEN5VU40X0xzSS1sYUhUQS1BVDdLVVBVUFd2cVVJeXZnR3RmSElqTkF6SVNzWHR5UUZ30gHDAUFVX3lxTE1fME9uaEhLbjF6VVg3TnpEd2s4SjUyU0FUNjZNLUZ4bUM2a0gtcjFpYVRmRW5TMWt2dURPNjZ4c2dZdE9SVm9nQXl4VlJEU1RmOVZGdF93M2xpcmdEdTE0cnVXVHZfR3I0eVh4U3VlWGlTN0JZTTlqU0ZOZm05SUN0TFAwY3NBVkxkcWNBM29HZkd1OXhfeEdzbkt6M3I2Sm1XQUhtQzlXSHhlRjBtUk8tYk1qRkFsczVnaEp1UlNvMlVmYw?oc=5",
+   "source": "Simply Wall St",
+   "lang": "en",
+   "query": "Iraq oil contract",
+   "published": "2026-12-27T18:07:52+00:00",
+   "ts": 1798394872000,
+   "company": "Chevron",
+   "group": "ioc",
+   "category": "contract",
+   "score": 9,
+   "addedAt": "2026-12-27T20:40:51.591811+00:00"
+  },
   {
    "id": "c6693c6bb9d041fa2aad",
    "title": "PetroChina Eyes Environmentally Friendly Oil Fields in Iraq - Egypt Oil & Gas",

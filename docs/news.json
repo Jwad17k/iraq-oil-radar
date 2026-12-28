@@ -1,9 +1,24 @@
 {
- "lastRun": "2026-12-28T06:29:09.147100+00:00",
- "added": 2,
- "scanned": 7,
+ "lastRun": "2026-12-28T19:01:02.887894+00:00",
+ "added": 1,
+ "scanned": 5,
  "errors": [],
  "items": [
+  {
+   "id": "0775db2ff67c347930be",
+   "title": "PetroChina Accelerates Green Oilfield Projects in Iraq, Targets Gas Flaring Cuts - ChemAnalyst",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMWlkSEU5OWJUR1JOaFc2bFF6dUxkQ0I5Uk5jZG5xLS10d0g0Z1JwTk80ZFZVa0FldkFVVXRleDZpVWZqV2V6VFlCazBEOHFvSmlOY3lCZ2o4amc3Ym1VbjF2Rlo1dXdObFdmR25OTzFoS2pIVFpMQm5JQl9nWFc5TlBORGxyXzJaSTN0OFpUR2xpem16Nm9IUWxMc21QeDFGZDlHT3pBRkxmME5XR25HdmdITQ?oc=5",
+   "source": "ChemAnalyst",
+   "lang": "en",
+   "query": "Iraq oilfield",
+   "published": "2026-12-28T07:11:12+00:00",
+   "ts": 1798441872000,
+   "company": "PetroChina / CNPC",
+   "group": "ioc",
+   "category": "project",
+   "score": 8,
+   "addedAt": "2026-12-28T19:01:02.887894+00:00"
+  },
   {
    "id": "bcafa3062655337164f7",
    "title": "Weekly Recap: Eni retains earn-out liability and subsidiary acquires Iraqi assets - TradingView",

@@ -1,9 +1,39 @@
 {
- "lastRun": "2026-12-27T20:40:51.591811+00:00",
- "added": 1,
- "scanned": 5,
+ "lastRun": "2026-12-28T06:29:09.147100+00:00",
+ "added": 2,
+ "scanned": 7,
  "errors": [],
  "items": [
+  {
+   "id": "bcafa3062655337164f7",
+   "title": "Weekly Recap: Eni retains earn-out liability and subsidiary acquires Iraqi assets - TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQOW9KclVjTzhSNF93UE5zekdLMS1Qak53Z1luYjBDdlBsUXFmcmpQWFFEcmlGcmljTklvOXREaHpLRHk5dUlaS0k5R3JJWEJJLS1DOFYxeHkxTGlhWklPSzdNaGs0d01FeWdVSUlMczdtcGNWM0tIa09ndW0tZDZnME9TVkhGeUU3RHZSMXFSRkJxcU9xczZoTWY3MlNXLUQzYWtSbnMwV1huQXFwWmtHQk5Ka081XzFZRlhFem9hUnRfTk15R051VFFxeS1aT2NtdHgzcUp2eVhrUQ?oc=5",
+   "source": "TradingView",
+   "lang": "en",
+   "query": "Iraq oil contract",
+   "published": "2026-12-28T05:00:00+00:00",
+   "ts": 1798434000000,
+   "company": "Eni",
+   "group": "ioc",
+   "category": "contract",
+   "score": 9,
+   "addedAt": "2026-12-28T06:29:09.147100+00:00"
+  },
+  {
+   "id": "04af7c5a3da6b29b99b4",
+   "title": "Iraq's 12 Million Bpd Potential Hinges On ExxonMobil (NYSE: XOM) And Chevron (NYSE: CVX) Seawater Push - Foreign Policy Journal",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxObDhNWkhhWHowWE4yclQ4LVlxV0UzY1RiemtwbEthWDR4RjRsTzVCVHZrazJkaF9lNFZBVENLUUNES2lCaXdTWmp6QkI3dW9QTEFvYllsQkpxN2JIWTBXUmRTX2d4NjV6OS1LQnRGa2hOSktfdmc2ZVNHWGhOa3lwdV9sUy1OcjdBN01JNVdDQjROS0NlczRyZGJnemRRMEZhckI4SlpYbnRxMVNWeG9nM3JJT3lRS1g2VGpuUVM3U0hsdlV1WEpVT0ZrN1dvV3BzcVRHeDREdnBtekxj?oc=5",
+   "source": "Foreign Policy Journal",
+   "lang": "en",
+   "query": "Iraq oil contract",
+   "published": "2026-12-28T00:29:00+00:00",
+   "ts": 1798417740000,
+   "company": "Chevron",
+   "group": "ioc",
+   "category": "general",
+   "score": 6,
+   "addedAt": "2026-12-28T06:29:09.147100+00:00"
+  },
   {
    "id": "57d2bbfe0e6d0758db9d",
    "title": "Chevron (CVX) Finalizes Iraq West Qurna 2 Deal With 800,000 Barrel Capacity Target - Simply Wall St",

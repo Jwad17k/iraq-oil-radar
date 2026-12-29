@@ -1,9 +1,24 @@
 {
- "lastRun": "2026-12-29T02:58:34.538975+00:00",
+ "lastRun": "2026-12-29T12:32:54.385837+00:00",
  "added": 1,
- "scanned": 4,
+ "scanned": 2,
  "errors": [],
  "items": [
+  {
+   "id": "f3962ffa65e4eacb0c9e",
+   "title": "Chevron, ExxonMobil Advance Iraq Oilfield Projects To Boost Output - JPT Homepage",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZURzUVNneHEydjQ2cnBBenJNci0zMzFaS280WDFWaHlYbm80c2hDZF91TFZQeEIwSDM0VVdqQXBySUNYSkJ3bU1IUW9oRmxuNmZ2YWNrdjlOMDY4LW0zWVNNS2FDNlY1ZFhENXBTaTNXSVNCTk02S0RwdVIyMFJpZGVfNV95WGpqVHU0blV3?oc=5",
+   "source": "JPT Homepage",
+   "lang": "en",
+   "query": "Iraq oil contract",
+   "published": "2026-12-29T06:04:54+00:00",
+   "ts": 1798524294000,
+   "company": "Chevron",
+   "group": "ioc",
+   "category": "project",
+   "score": 8,
+   "addedAt": "2026-12-29T12:32:54.385837+00:00"
+  },
   {
    "id": "a944e80fb255563fb623",
    "title": "علي شداد: مشاريع نفطية واستثمارية كبرى في البصرة خلال 2027 وتوقعات بتوفير فرص عمل واسعة - الواجهة - المربد",

@@ -1,9 +1,24 @@
 {
- "lastRun": "2026-12-29T22:14:43.899504+00:00",
- "added": 0,
+ "lastRun": "2026-12-30T06:23:54.262329+00:00",
+ "added": 1,
  "scanned": 2,
  "errors": [],
  "items": [
+  {
+   "id": "e408e0cbd7a3ae654d3d",
+   "title": "Chevron (CVX) Stock May Be A Bargain As Iraq Oilfield Deals Loom - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSnFaOVlpNzBMRU1pM3JsWVg2MjFBd245N3R5cmwxUkhTT2VhU0pSMnVCbzRYQkQ3SlN2c2lobWE4YXNva0lUWXl3MnZuUjRiS0xBamMweVhGcFNZWk81VnNwX0dtOC1TNExYVXdLWF84Y0d6QkluRFU2b3pZem5uUkdLeTNYWkJ2M1I5N1R6RlZGTVc2d0ZHY3VR?oc=5",
+   "source": "Yahoo Finance",
+   "lang": "en",
+   "query": "Chevron Iraq",
+   "published": "2026-12-30T04:20:00+00:00",
+   "ts": 1798604400000,
+   "company": "Chevron",
+   "group": "ioc",
+   "category": "contract",
+   "score": 9,
+   "addedAt": "2026-12-30T06:23:54.262329+00:00"
+  },
   {
    "id": "f3962ffa65e4eacb0c9e",
    "title": "Chevron, ExxonMobil Advance Iraq Oilfield Projects To Boost Output - JPT Homepage",

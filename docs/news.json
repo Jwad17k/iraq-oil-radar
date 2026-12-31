@@ -1,9 +1,24 @@
 {
- "lastRun": "2026-12-31T06:19:32.874344+00:00",
- "added": 2,
- "scanned": 7,
+ "lastRun": "2026-12-31T16:25:39.273675+00:00",
+ "added": 1,
+ "scanned": 3,
  "errors": [],
  "items": [
+  {
+   "id": "e78354e78ea0303c44ba",
+   "title": "ExxonMobil and Chevron Deals Target Iraq's Oil Expansion - Dosya Haber",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUXQ0MTVHOW9KeGF1MVNVdzNaM3EydEZWblhqR2lVcUdvTnkwSV8yVFhjaTQza0NqTmo5NmotY0FXaGxCck1HemtrSXBjYS1McVV1U3RIbXJWLV9kZWgwcFY2bFFCbXFZWlRjZHgza0xGYW53ZjdhaFY4cFhpRG5WVlprZzRZcUtxeXlJaXBBMjF5bWhTUmtPMjJrZWhhdnlP?oc=5",
+   "source": "Dosya Haber",
+   "lang": "en",
+   "query": "Iraq oil contract",
+   "published": "2026-12-31T06:24:18+00:00",
+   "ts": 1798698258000,
+   "company": "Chevron",
+   "group": "ioc",
+   "category": "contract",
+   "score": 9,
+   "addedAt": "2026-12-31T16:25:39.273675+00:00"
+  },
   {
    "id": "f8309945095912e6313d",
    "title": "Exxon, Chevron to Boost Iraq’s Oil Output Significantly - NewzTodays",

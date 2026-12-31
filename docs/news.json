@@ -1,9 +1,39 @@
 {
- "lastRun": "2026-12-30T22:05:57.983327+00:00",
- "added": 0,
- "scanned": 6,
+ "lastRun": "2026-12-31T06:19:32.874344+00:00",
+ "added": 2,
+ "scanned": 7,
  "errors": [],
  "items": [
+  {
+   "id": "f8309945095912e6313d",
+   "title": "Exxon, Chevron to Boost Iraq’s Oil Output Significantly - NewzTodays",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRTNSWTRhQ0RDS0RoUE5RMmd4Mk1SQVVNME5GQnprUWVzWTlpVl9Da1RjWElHZzdmVUg1ZWlxTzlfZjZRZU5mQXdWZEtnaGRHa1ZDVzFma2Fzb2Z6RVhBMVBOWDdDWWVjRENtU3JUVlNNcFFmaGdZNUJ6eHBSQ3B1UjEtTQ?oc=5",
+   "source": "NewzTodays",
+   "lang": "en",
+   "query": "Iraq oil contract",
+   "published": "2026-12-31T05:15:59+00:00",
+   "ts": 1798694159000,
+   "company": "Chevron",
+   "group": "ioc",
+   "category": "contract",
+   "score": 9,
+   "addedAt": "2026-12-31T06:19:32.874344+00:00"
+  },
+  {
+   "id": "f455acb85812b765edcd",
+   "title": "Iraq signs oil field development deals with ExxonMobil and Chevron - UA.NEWS",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMF94bGthX2s1QUh6c2dkY2NieXZCM3FVMUF6WU11Y1pybENMdG1KblNwSlhmXzRWRXRVSkVNYTJUMWlPbFBfa3dTSjlYR0NBZ0dOQi0zVzRfYTlXOWpWLV9iTnpGbkVJRWtRbEhiUmNDdHpmdGVySGtHWDJjVzB4VTAzMmI5SUdsaEdYZW1idllkbjdDUnR0M3RvbmRWTFc2aTkyYUV3?oc=5",
+   "source": "UA.NEWS",
+   "lang": "en",
+   "query": "Iraq oil contract",
+   "published": "2026-12-31T00:21:36+00:00",
+   "ts": 1798676496000,
+   "company": "Chevron",
+   "group": "ioc",
+   "category": "contract",
+   "score": 11,
+   "addedAt": "2026-12-31T06:19:32.874344+00:00"
+  },
   {
    "id": "20d498523db91945515b",
    "title": "How Iraq And Kazakhstan Deals Will Impact Chevron (CVX) Stock - Simply Wall St",

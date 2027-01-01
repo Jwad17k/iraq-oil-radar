@@ -1,9 +1,24 @@
 {
- "lastRun": "2027-01-01T12:48:49.300501+00:00",
- "added": 0,
- "scanned": 0,
+ "lastRun": "2027-01-01T22:16:13.443929+00:00",
+ "added": 1,
+ "scanned": 2,
  "errors": [],
  "items": [
+  {
+   "id": "c856fb2f98e8299acd1d",
+   "title": "Should Iraq Oil Expansion Require Action From Chevron (CVX) Investors? - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOR0Q3WkUxOFl0TjdZNlh4cE9vQzVSRmZ1aVpfajM4SHlRUF9fbG5PXzJEVG96M3kxRWJnOXlEdGFSelVwRmRraWpydXNIS3plSkZjcVByV29WbXB4U1NWbHJ1M2lIYTdHZWlnc2IwZHdxZm9QbUFJa1R2LXBVSk1LUjlwVzBwbDlHbUhqMGFqYUt3YXRm?oc=5",
+   "source": "Yahoo Finance",
+   "lang": "en",
+   "query": "Iraq oilfield",
+   "published": "2027-01-01T14:09:06+00:00",
+   "ts": 1798812546000,
+   "company": "Chevron",
+   "group": "ioc",
+   "category": "general",
+   "score": 6,
+   "addedAt": "2027-01-01T22:16:13.443929+00:00"
+  },
   {
    "id": "e78354e78ea0303c44ba",
    "title": "ExxonMobil and Chevron Deals Target Iraq's Oil Expansion - Dosya Haber",
